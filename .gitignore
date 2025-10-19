@@ -1,0 +1,53 @@
+# Compiled class files
+*.class
+target/
+*.jar
+*.war
+*.ear
+
+# Log files
+*.log
+logs/
+
+# TestNG
+test-output/
+
+# Maven
+.mvn/
+mvnw
+mvnw.cmd
+
+# IDE Files
+.idea/
+*.iml
+.vscode/
+.classpath
+.project
+.settings/
+
+# Test Reports
+test-reports/
+cucumber-reports/
+extent-reports/
+allure-results/
+allure-report/
+
+# Screenshots
+screenshots/
+
+# OS Files
+.DS_Store
+Thumbs.db
+
+# Temporary files
+*.tmp
+*.bak
+*.swp
+*~
+
+# Mobile
+*.apk
+*.ipa
+
+# Node modules (if any)
+node_modules/

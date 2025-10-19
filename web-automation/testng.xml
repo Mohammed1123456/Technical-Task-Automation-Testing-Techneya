@@ -1,0 +1,9 @@
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Web Automation Suite" verbose="1">
+    <test name="STC TV Subscription Tests">
+        <classes>
+            <class name="com.techneya.web.runners.TestRunner"/>
+        </classes>
+    </test>
+</suite>
+
